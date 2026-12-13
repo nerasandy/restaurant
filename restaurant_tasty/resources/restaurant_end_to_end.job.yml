@@ -1,0 +1,31 @@
+resources:
+  jobs:
+    Restaurant_with_dashboard:
+      name: Restaurant with dashboard
+      tasks:
+        - task_key: restaurant_etl_pipeline
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.restaurant_tasty_etl.id}
+            parameters:
+              catalog: ${var.catalog}
+              env: ${var.env}
+        - task_key: Restaurant_dashboard
+          depends_on:
+            - task_key: restaurant_etl_pipeline
+          dashboard_task:
+            subscription:
+              subscribers:
+                - user_name: hrprnitcorp@gmail.com
+              attachment:
+                page_attachment: {}
+            warehouse_id: ac4b02f9c1bf49f1
+            dashboard_id: ${resources.dashboards.restaurant stat charts.id}
+      queue:
+        enabled: true
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: env
+          default: ${var.env}
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/Users/hrprnitcorp@gmail.com
