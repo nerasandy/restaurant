@@ -2,5 +2,5 @@ resources:
   dashboards:
     restaurant_stat_charts:
       display_name: restaurant_stat_charts_prod
-      file_path: ../src/dashboard/Restaurant stat charts.lvdash.json
+      file_path: ../src/dashboard/Restaurant_stat_charts.lvdash.json
       warehouse_id: ${var.warehouse_id}
