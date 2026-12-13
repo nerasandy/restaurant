@@ -1,7 +1,7 @@
 resources:
   jobs:
     Restaurant_with_dashboard:
-      name: Restaurant with dashboard
+      name: Restaurant with dashboard prod
       tasks:
         - task_key: restaurant_etl_pipeline
           pipeline_task:

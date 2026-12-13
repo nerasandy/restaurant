@@ -3,7 +3,7 @@
 resources:
   pipelines:
     restaurant_tasty_etl:
-      name: Restaurant_business
+      name: Restaurant_business prod
       configuration:
         catalog: ${var.catalog}
         env: ${var.env}
