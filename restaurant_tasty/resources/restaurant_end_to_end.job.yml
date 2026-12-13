@@ -19,7 +19,7 @@ resources:
               attachment:
                 page_attachment: {}
             warehouse_id: ac4b02f9c1bf49f1
-            dashboard_id: ${resources.dashboards.restaurant stat charts.id}
+            dashboard_id: ${resources.dashboards.restaurant_stat_charts.id}
       queue:
         enabled: true
       parameters:
