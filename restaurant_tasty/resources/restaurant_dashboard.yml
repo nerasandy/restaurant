@@ -1,0 +1,6 @@
+resources:
+  dashboards:
+    restaurant stat charts:
+      display_name: restaurant stat charts
+      file_path: ../src/dashboard/Restaurant stat charts.lvdash.json
+      warehouse_id: ${var.warehouse_id}

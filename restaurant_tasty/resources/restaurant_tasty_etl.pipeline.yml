@@ -1,0 +1,22 @@
+# The main pipeline for restaurant_tasty
+
+resources:
+  pipelines:
+    restaurant_tasty_etl:
+      name: Restaurant_business
+      configuration:
+        catalog: ${var.catalog}
+        env: ${var.env}
+      libraries:
+        - glob:
+            include: ../src/restaurant_tasty_etl/transformations/**
+      schema: default
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: ${var.catalog}
+      serverless: true
+      root_path: ../src/restaurant_tasty_etl
+
+
