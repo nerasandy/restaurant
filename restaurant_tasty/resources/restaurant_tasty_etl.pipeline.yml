@@ -15,7 +15,7 @@ resources:
       development: false
       photon: true
       channel: CURRENT
-      catalog: ${var.catalog}
+      catalog: restaurant_prod
       serverless: true
       root_path: ../src/restaurant_tasty_etl
 
